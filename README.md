@@ -109,44 +109,10 @@ philosophy: >
 
 ---
 
-<!-- ==================== TECH STACK ==================== -->
-
-<h2 align="center">03 / TECHNOLOGY MATRIX</h2>
-
-<p align="center">
-  <b>LANGUAGES</b>
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,rust,go&theme=dark" />
-</p>
-
-<p align="center">
-  <b>DEVELOPMENT</b>
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nodejs,js,html,css&theme=dark" />
-</p>
-
-<p align="center">
-  <b>ENVIRONMENT & TOOLS</b>
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,arch,bash,android,git,ollama&theme=dark" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/KiCad-0D1117?style=for-the-badge&logo=kicad&logoColor=7CFFCB" />
-  <img src="https://img.shields.io/badge/Hyprland-0D1117?style=for-the-badge&logo=wayland&logoColor=7CFFCB" />
-</p>
-
----
 
 <!-- ==================== PROJECTS ==================== -->
 
-<h2 align="center">04 / SELECTED PROJECTS</h2>
+<h2 align="center">05 / SELECTED PROJECTS</h2>
 
 <p align="center">
   <sub>Things I've built, experimented with, and continue to improve.</sub>
@@ -234,34 +200,6 @@ philosophy: >
 </table>
 
 ---
-
-<!-- ==================== STATISTICS ==================== -->
-
-<!-- GITHUB ANALYTICS -->
-
-<h2 align="center">05 / GITHUB ANALYTICS</h2>
-
-<p align="center">
-  <sub>LIVE PROFILE STATISTICS // ROOTXTREM3</sub>
-</p>
-
-<p align="center">
-  <img width="49%"
-    src="https://ghstats.dev/api/card?username=rootxtrem3&theme=midnight&bg=0D1117&text=A9B7C6&title_color=7CFFCB&icon_color=818CF8&border_color=263449"
-    alt="GitHub statistics" />
-  <img width="49%"
-    src="https://ghstats.dev/api/langs?username=rootxtrem3&theme=midnight&layout=compact&bg=0D1117&text=A9B7C6&title_color=7CFFCB&border_color=263449"
-    alt="Top programming languages" />
-</p>
-
-<h3 align="center">CONTRIBUTION ACTIVITY</h3>
-
-<p align="center">
-  <img width="96%"
-    src="https://ghstats.dev/api/sparkline?username=rootxtrem3&days=90&width=900&height=150&line_color=7CFFCB&fill_color=173B4F&hide_border=true"
-    alt="90-day GitHub activity" />
-</p>
-
 <p align="center">
   <img src="https://ghstats.dev/api/mini?username=rootxtrem3&metric=stars&color=818CF8&style=for-the-badge" />
   <img src="https://ghstats.dev/api/mini?username=rootxtrem3&metric=followers&color=7CFFCB&style=for-the-badge" />
@@ -272,7 +210,7 @@ philosophy: >
 
 <!-- ==================== CONNECT ==================== -->
 
-<h2 align="center">06 / ESTABLISH CONNECTION</h2>
+<h2 align="center">04 / ESTABLISH CONNECTION</h2>
 
 <p align="center">
   <a href="https://port-puce-seven.vercel.app">
